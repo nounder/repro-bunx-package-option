@@ -1,0 +1,14 @@
+{
+  "name": "repro-bunx-package-option",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "dprint": "^0.50.2",
+    "dprint-cli": "^0.3.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
